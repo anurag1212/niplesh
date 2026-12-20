@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last of the Feynman Diagrams</title>
+<meta name="description" content="The last valiant stand by humanity to keep the general human population in the loop in the age of superintelligent AI. A collection of small, comprehensible machines.">
+<style>
+  :root{
+    --board:#101613; --board2:#161e1a; --chalk:#e8e4d8; --dim:#9aa79c;
+    --photon:#e8b34b; --electron:#7fc7b5; --red:#d96a57; --line:#2a352e;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:
+      radial-gradient(1200px 600px at 70% -10%, #1c2822 0%, transparent 60%),
+      radial-gradient(900px 500px at 0% 110%, #182019 0%, transparent 55%),
+      var(--board);
+    color:var(--chalk);
+    font-family:Georgia,'Iowan Old Style','Times New Roman',serif;
+    line-height:1.55;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:64px 24px 80px}
+  .kicker{
+    font-family:ui-monospace,'SF Mono',Menlo,monospace; font-size:12px;
+    letter-spacing:.28em; text-transform:uppercase; color:var(--photon);
+  }
+  h1{
+    font-size:clamp(40px,7.5vw,72px); line-height:1.04; font-weight:400;
+    margin:18px 0 8px; letter-spacing:-.01em;
+  }
+  h1 em{color:var(--electron)}
+  .stand{
+    font-size:clamp(18px,2.6vw,22px); color:var(--chalk); max-width:36em;
+    margin:22px 0 0;
+  }
+  .stand b{color:var(--photon); font-weight:400}
+  .diagram{margin:44px 0 8px}
+  .diagram figcaption{
+    font-family:ui-monospace,Menlo,monospace; font-size:12px; color:var(--dim);
+    letter-spacing:.08em; margin-top:10px;
+  }
+  .manifesto{
+    border-left:2px solid var(--photon); padding:4px 0 4px 22px; margin:44px 0;
+    max-width:38em; font-size:17px; color:#cfd4c6;
+  }
+  .manifesto p{margin:0 0 14px}
+  .manifesto p:last-child{margin:0}
+  h2{
+    font-family:ui-monospace,Menlo,monospace; font-size:13px; font-weight:400;
+    letter-spacing:.28em; text-transform:uppercase; color:var(--dim);
+    margin:56px 0 18px;
+  }
+  .exhibits{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px}
+  .card{
+    display:block; text-decoration:none; color:inherit;
+    background:linear-gradient(160deg,var(--board2),#121814);
+    border:1px solid var(--line); border-radius:14px; padding:22px;
+    transition:border-color .2s, transform .2s;
+  }
+  a.card:hover{border-color:var(--photon); transform:translateY(-2px)}
+  .card .no{
+    font-family:ui-monospace,Menlo,monospace; font-size:11px;
+    letter-spacing:.24em; color:var(--photon); text-transform:uppercase;
+  }
+  .card h3{font-size:24px; font-weight:400; margin:10px 0 8px}
+  .card p{margin:0; color:var(--dim); font-size:15px}
+  .card .go{
+    margin-top:16px; font-family:ui-monospace,Menlo,monospace;
+    font-size:12px; letter-spacing:.14em; color:var(--electron);
+  }
+  .card.pending{opacity:.55; border-style:dashed}
+  .card.pending .no{color:var(--dim)}
+  footer{
+    margin-top:72px; padding-top:22px; border-top:1px solid var(--line);
+    font-family:ui-monospace,Menlo,monospace; font-size:12px; color:var(--dim);
+    display:flex; flex-wrap:wrap; gap:8px 28px; justify-content:space-between;
+  }
+  footer a{color:var(--electron); text-decoration:none}
+  .photon-path{stroke-dasharray:6 7; animation:flow 1.6s linear infinite}
+  @keyframes flow{to{stroke-dashoffset:-26}}
+  @media (prefers-reduced-motion:reduce){.photon-path{animation:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">Est. 2026 · Humanity, still in the loop</div>
+  <h1>The Last of the<br><em>Feynman Diagrams</em></h1>
+  <p class="stand">The last valiant stand by humanity to keep the general human
+  population <b>“in the loop”</b> in the age of superintelligent AI.</p>
+
+  <figure class="diagram" aria-label="A Feynman diagram: two particles exchange a photon, with a loop correction">
+    <svg viewBox="0 0 760 240" width="100%" role="img">
+      <!-- incoming electron -->
+      <line x1="30" y1="200" x2="250" y2="120" stroke="#7fc7b5" stroke-width="2.5"/>
+      <!-- outgoing electron -->
+      <line x1="250" y1="120" x2="470" y2="200" stroke="#7fc7b5" stroke-width="2.5"/>
+      <!-- second electron line -->
+      <line x1="290" y1="40" x2="510" y2="120" stroke="#7fc7b5" stroke-width="2.5"/>
+      <line x1="510" y1="120" x2="730" y2="40" stroke="#7fc7b5" stroke-width="2.5"/>
+      <!-- photon exchange (wavy) -->
+      <path class="photon-path" d="M250,120 q32,-38 65,0 q32,38 65,0 q32,-38 65,0 q32,38 65,0"
+            fill="none" stroke="#e8b34b" stroke-width="2.5"/>
+      <!-- the loop -->
+      <circle cx="380" cy="120" r="34" fill="none" stroke="#d96a57" stroke-width="2.5"/>
+      <!-- vertices -->
+      <circle cx="250" cy="120" r="5" fill="#e8e4d8"/>
+      <circle cx="510" cy="120" r="5" fill="#e8e4d8"/>
+      <!-- labels -->
+      <text x="36" y="228" fill="#9aa79c" font-family="ui-monospace,Menlo,monospace" font-size="13">human</text>
+      <text x="662" y="30" fill="#9aa79c" font-family="ui-monospace,Menlo,monospace" font-size="13">machine</text>
+      <text x="352" y="196" fill="#d96a57" font-family="ui-monospace,Menlo,monospace" font-size="13">the loop</text>
+      <text x="330" y="66" fill="#e8b34b" font-family="ui-monospace,Menlo,monospace" font-size="13">γ — understanding, exchanged</text>
+    </svg>
+    <figcaption>Fig. 1 — A human and a machine exchange understanding. The loop correction is where we live now.</figcaption>
+  </figure>
+
+  <div class="manifesto">
+    <p>A Feynman diagram is a promise: that something impossibly complex can be
+    drawn on a napkin, in lines anyone can follow. The machines no longer need
+    the napkin. They compute in dimensions we cannot picture, and the answers
+    arrive already finished.</p>
+    <p>This is a small collection of counter-moves — tiny, comprehensible
+    machines, each one drawn to be followed line by line. Not to out-compute
+    the superintelligence. Just to stay in the loop.</p>
+  </div>
+
+  <h2>The Exhibits</h2>
+  <div class="exhibits">
+    <a class="card" href="https://wealth-frontier-roan.vercel.app">
+      <div class="no">Exhibit Nº 1</div>
+      <h3>The Wealth Frontier</h3>
+      <p>The most money anyone had made by each age of their life — self-made,
+      or including inheritance. One line, drawn across a lifetime.</p>
+      <div class="go">ENTER →</div>
+    </a>
+    <div class="card pending">
+      <div class="no">Exhibit Nº 2</div>
+      <h3>Not yet drawn</h3>
+      <p>The next diagram is still chalk dust. It will appear here when a
+      human asks for it.</p>
+      <div class="go">PENDING</div>
+    </div>
+    <div class="card pending">
+      <div class="no">Exhibit Nº 3</div>
+      <h3>Not yet drawn</h3>
+      <p>Reserved for whatever needs explaining next.</p>
+      <div class="go">PENDING</div>
+    </div>
+  </div>
+
+  <footer>
+    <span>Drawn by hand. Computed by machine. Understood by both, hopefully.</span>
+    <span>Source: <a href="https://github.com/anurag1212/niplesh">github.com/anurag1212/niplesh</a></span>
+  </footer>
+</div>
+</body>
+</html>
