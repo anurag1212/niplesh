@@ -29,4 +29,4 @@ Self-made frontier: Mercor trio $2.2B at 22 → Zuckerberg alone through his 20s
 ## Deploy
 Lives in the `niplesh` monorepo; Vercel project `wealth-frontier` with root
 directory `wealth-frontier/`. Push to `main` auto-deploys. No env vars, no
-build command. Live: https://wealth-frontier-flax.vercel.app
+build command. Live: https://wealth-frontier-roan.vercel.app

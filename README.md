@@ -8,7 +8,7 @@ separate Vercel project (root directory = that folder), deployed on push to
 
 | App | Folder | Live |
 | --- | --- | --- |
-| The Wealth Frontier — richest by age | [`wealth-frontier/`](wealth-frontier/) | https://wealth-frontier-flax.vercel.app |
+| The Wealth Frontier — richest by age | [`wealth-frontier/`](wealth-frontier/) | https://wealth-frontier-roan.vercel.app |
 
 ## Workflow
 
