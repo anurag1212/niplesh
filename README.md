@@ -10,7 +10,7 @@ on push to `main`. The collection site indexes them all.
 
 | App | Folder | Live |
 | --- | --- | --- |
-| The Last of the Feynman Diagrams — the collection | [`last-of-the-feynman-diagrams/`](last-of-the-feynman-diagrams/) | TBD |
+| The Last of the Feynman Diagrams — the collection | [`last-of-the-feynman-diagrams/`](last-of-the-feynman-diagrams/) | https://last-of-the-feynman-diagrams.vercel.app |
 | The Wealth Frontier — richest by age | [`wealth-frontier/`](wealth-frontier/) | https://wealth-frontier-roan.vercel.app |
 
 ## Workflow
